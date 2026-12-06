@@ -6,7 +6,7 @@ install:
 	uv sync --no-dev
 
 format:
-	@pre-commit run -a
+	@uv run pre-commit run -a
 
 lint:
 	@pre-commit run ruff-check -a
