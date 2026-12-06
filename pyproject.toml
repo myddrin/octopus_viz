@@ -14,7 +14,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "pytest==9.0.1",
+    "pytest==9.0.3",
     "pytest-django==4.11.1",
     "pytest-random-order==1.2.0",
     "changelog_gen==0.13.8",
