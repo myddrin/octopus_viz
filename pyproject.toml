@@ -9,7 +9,7 @@ dependencies = [
     "Django==5.2.20",
     "requests==2.34.2",
     "pytz==2026.6",  # TODO(tr) switch to timezone
-    "django-bootstrap5==25.3", # TODO(tr) 26.1 needs django 6
+    "django-bootstrap5==26.4", # TODO(tr) 26.1 needs django 6
 ]
 
 [dependency-groups]
