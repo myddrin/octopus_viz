@@ -12,7 +12,7 @@ lint:
 	@uv run pre-commit run ruff-check -a
 
 #tests:
-#	cd octopus_viz/; python manage.py test
+#	cd octopus_viz/; uv run manage.py test
 
 update-db:
 	cd octopus_viz/; uv run manage.py migrate
