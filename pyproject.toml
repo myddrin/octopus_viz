@@ -6,10 +6,10 @@ authors = [{ name = "Thomas Richard", email = "thomrich0@gmail.com" }]
 requires-python = ">=3.12,<3.13"
 readme = "README.md"
 dependencies = [
-    "Django==5.2.8",
-    "requests==2.32.5",
-    "pytz==2025.2",  # TODO(tr) switch to timezone
-    "django-bootstrap5==25.3",
+    "Django==5.2.20",
+    "requests==2.34.2",
+    "pytz==2026.6",  # TODO(tr) switch to timezone
+    "django-bootstrap5==25.3", # TODO(tr) 26.1 needs django 6
 ]
 
 [dependency-groups]
