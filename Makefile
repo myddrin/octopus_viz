@@ -9,7 +9,7 @@ format:
 	@uv run pre-commit run -a
 
 lint:
-	@pre-commit run ruff-check -a
+	@uv run pre-commit run ruff-check -a
 
 #tests:
 #	cd octopus_viz/; python manage.py test
